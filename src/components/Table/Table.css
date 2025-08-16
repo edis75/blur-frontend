@@ -1,0 +1,13 @@
+.table-wrap{background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden}
+.table{width:100%;border-collapse:collapse}
+.table thead th{background:#f8fafc;text-align:left;font-weight:600;padding:10px 12px;font-size:14px}
+.table td{padding:12px;border-top:1px solid #f1f5f9;font-size:14px}
+.clickable{cursor:pointer}
+.clickable:hover td{background:#f9fafb}
+
+.badge{display:inline-block;padding:2px 8px;border-radius:999px;border:1px solid #e5e7eb;font-size:12px}
+.badge.ok{background:#e7f7ec;color:#166534;border-color:#c8e9d2}
+.badge.warn{background:#fff4e5;color:#8a5a00;border-color:#ffe1b8}
+.badge.muted{background:#eef2f7;color:#475569;border-color:#e2e8f0}
+
+.muted{color:#6b7280;text-align:center;padding:14px}
